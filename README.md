@@ -32,7 +32,8 @@ These days I spend most of my time on two things:
 
 ### What I reach for
 
-- **Python 3.14** with **FastAPI**, **SQLAlchemy** and **Pydantic**, managed with **uv**
+- **Python 3.14** with **Quart** (async Flask, under keel and every app on it), **SQLAlchemy**
+  and **Pydantic**, managed with **uv**. **Flask** on DriverHub, **FastAPI** where it fits.
 - **PostgreSQL** (20+ years and counting), plus **DuckDB** for analytics
 - **htmx** + **CoreUI** for server-rendered UIs that stay simple
 - **MCP** (FastMCP) to give AI assistants safe, scoped access to real data
@@ -65,7 +66,6 @@ Build things. Solve problems. Make people happy. That's the whole job, and I sti
 
 <p>
   <img height="32" src="https://cdn.simpleicons.org/python" alt="Python" />
-  <img height="32" src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" />
   <img height="32" src="https://cdn.simpleicons.org/sqlalchemy" alt="SQLAlchemy" />
   <img height="32" src="https://cdn.simpleicons.org/pydantic" alt="Pydantic" />
   <img height="32" src="https://cdn.simpleicons.org/uv" alt="uv" />
