@@ -1,104 +1,85 @@
-<h1 align="left" id="mjgraham123-title">:wave: Hi. I'm Matt.</h1>
-<h3 align="left">
-  I am the architect of <a href="https://avatarfleet.com" >AvatarFleet</a>'s DriverHub 
-  - an Applicant Tracking, Compliance Management, and Learning Management SaaS Platform.
-</h3>
+# Hi, I'm Matt 👋
 
-<ul>
-  <li>👨‍💻 I am a proficient Python engineer, a Javascript hacker, and curiously dabbling in all things AI</li>
-  <li>🌱 My primary frameworks are FastAPI, Flask, and FastMCP</li>
-  <li>🤗 PostgreSQL is my go-to database of 20+ years. SQLAlchemy is my ORM of choice.</li>
-  <li>🕸 Linux, Docker, and AWS are my comfort zones for infrastructure- Windows has been long left behind</li>
-  <li>👌 While I love coding, developing teams, teaching, and being in front of clients is my true drive 👨‍💼 🤝</li>
-</ul>
+**Architect of [AvatarFleet](https://avatarfleet.com)'s DriverHub** — the
+applicant tracking, compliance and learning platform trucking fleets use to hire and keep
+qualified drivers.
 
-<br>
+### What drives me
 
-<h2 align="left" id="mjgraham123-tech">This is the stuff I work with every day:</h2>
+- 🛠️ **I love to build.** Give me a blank repo and a real need, and I'm happy for days.
+- 🧩 **I love to solve problems.** The messier the better: tangled data, stubborn
+  integrations, a process everyone has just learned to live with.
+- 😊 **I love to make others happy.** The best moment in this work is when a customer, a
+  teammate or a driver says "that's exactly what I needed." Sitting with people to
+  understand the problem, teaching, and growing teams are where that starts.
 
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-      <br>Pyhton
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg" />
-      <br>Flask
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
-      <br>FastAPI
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" />
-      <br>SQLAlchemy
-    </td>
-    <td align="center" width="96">
-      <img src="https://avatars.githubusercontent.com/u/110818415?s=200&v=4" />
-      <br>Pydantic
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-      <br>PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
-      <br>Redis
-    </td>
-    <td align="center" width="96">
-      <img src="https://docs.celeryq.dev/en/stable/_static/celery_512.png" />
-      <br>Celery
-    </td>
-    <td align="center" width="96">
-      <img src="https://bestofjs.org/logos/alpine.dark.svg" />
-      <br>Alpine JS
-    </td>     
-    <td align="center" width="96">
-      <img src="https://upload.wikimedia.org/wikipedia/commons/c/c4/SVGmix-XRp12W-htmx.svg" />
-      <br>HTMX
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-plain.svg" />
-      <br>Debian Linux
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-      <br>Docker
-    </td>
-    <td align="center" width="96">
-      <img src="https://a0.awsstatic.com/libra-css/images/logos/aws_smile-header-desktop-en-white_59x35@2x.png" />
-      <br>AWS
-    </td> 
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-      <br>GitHub
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-plain.svg" />
-      <br>VSCode
-    </td>
-    <td align="center" width="96">
-      <img src="https://reverbc.gallerycdn.vsassets.io/extensions/reverbc/vscode-pytest/0.1.1/1617123275355/Microsoft.VisualStudio.Services.Icons.Default" />
-      <br>Pytest
-    </td>     
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sentry/sentry-original.svg" />
-      <br>Sentry
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" />
-      <br>Vue
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.worldvectorlogo.com/logos/twilio.svg" />
-      <br>Twilio
-    </td>
-    <td align="center" width="96">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/raspberrypi/raspberrypi-original.svg" />
-      <br>Raspberry Pi
-    </td>
-  </tr>
-</table>
+### What I'm building now
+
+These days I spend most of my time on two things:
+
+- **Turning one big platform into a fleet of small, focused apps.** I built *keel*, a shared
+  Python framework (auth, roles, settings, audit, UI shell, deploy tooling), and a dozen-plus
+  apps sit on it: HRIS and payroll sync, MVR monitoring, telematics, messaging, analytics,
+  a public API, an MCP server, recruiting sources and more. One rulebook, one release
+  process, every app shipping on its own.
+- **Building software with AI agents as real teammates.** Claude Code writes most of my
+  code now. My job has moved to architecture, product decisions and review: issues first,
+  written standards the agents follow, CI that enforces them, and screenshots before UI
+  ships. I'm learning a lot about what makes that work (and what doesn't). Proof it's
+  working: I traded my 16" MacBook Pro for a MacBook Air. The heavy lifting
+  happens in the lab; the laptop is just where I supervise an army of agents working on my
+  behalf.
+
+### What I reach for
+
+- **Python 3.14** with **FastAPI**, **SQLAlchemy** and **Pydantic**, managed with **uv**
+- **PostgreSQL** (20+ years and counting), plus **DuckDB** for analytics
+- **htmx** + **CoreUI** for server-rendered UIs that stay simple
+- **MCP** (FastMCP) to give AI assistants safe, scoped access to real data
+- **Docker Compose** everywhere: one image per app, pull-based deploys, same stack on a
+  laptop, a dev box or AWS
+- **AWS** (EC2, RDS, ALB, S3), **GitHub Actions**, **Sentry**, **Twilio**
+
+### The homelab
+
+My homelab is where the work actually gets built: a seven-server **Proxmox** cluster with a
+pair of **NVIDIA RTX Pro 6000 Blackwell** GPUs for local AI. It runs dozens of containers and
+VMs:
+
+- 🧪 **Staging environments** that mirror the production stack
+- ✅ **Local CI runners**, so checks run fast and close to the code
+- 🤖 **A private AI cloud**: local models and remote AI agents working on real tasks
+- 💻 **Developer workstations**, ready to open from anywhere
+
+**Caddy** fronts it all and **Tailscale** ties it together, so the whole lab is a few
+keystrokes away from wherever the Air and I happen to be.
+
+At home, the command deck is a **Mac Studio Ultra** driving a **57" Samsung** ultrawide and
+three more 4K monitors: plenty of room to watch a lot of agents at once.
+
+---
+
+Build things. Solve problems. Make people happy. That's the whole job, and I still love it.
+
+📍 Philadelphia area · [LinkedIn](https://www.linkedin.com/in/mjgraham123)
+
+<p>
+  <img height="32" src="https://cdn.simpleicons.org/python" alt="Python" />
+  <img height="32" src="https://cdn.simpleicons.org/fastapi" alt="FastAPI" />
+  <img height="32" src="https://cdn.simpleicons.org/sqlalchemy" alt="SQLAlchemy" />
+  <img height="32" src="https://cdn.simpleicons.org/pydantic" alt="Pydantic" />
+  <img height="32" src="https://cdn.simpleicons.org/uv" alt="uv" />
+  <img height="32" src="https://cdn.simpleicons.org/postgresql" alt="PostgreSQL" />
+  <img height="32" src="https://cdn.simpleicons.org/duckdb" alt="DuckDB" />
+  <img height="32" src="https://cdn.simpleicons.org/htmx" alt="htmx" />
+  <img height="32" src="https://cdn.simpleicons.org/claude" alt="Claude" />
+  <img height="32" src="https://cdn.simpleicons.org/modelcontextprotocol" alt="MCP" />
+  <img height="32" src="https://cdn.simpleicons.org/docker" alt="Docker" />
+  <img height="32" src="https://cdn.simpleicons.org/githubactions" alt="GitHub Actions" />
+  <img height="32" src="https://cdn.simpleicons.org/proxmox" alt="Proxmox" />
+  <img height="32" src="https://cdn.simpleicons.org/nvidia" alt="NVIDIA" />
+  <img height="32" src="https://cdn.simpleicons.org/caddy" alt="Caddy" />
+  <img height="32" src="https://cdn.simpleicons.org/tailscale" alt="Tailscale" />
+  <img height="32" src="https://cdn.simpleicons.org/sentry" alt="Sentry" />
+  <img height="32" src="https://cdn.simpleicons.org/twilio" alt="Twilio" />
+</p>
