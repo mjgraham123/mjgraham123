@@ -1,8 +1,9 @@
 # Hi, I'm Matt 👋
 
-**Architect of [AvatarFleet](https://avatarfleet.com)'s DriverHub** — the
-applicant tracking, compliance and learning platform trucking fleets use to hire and keep
-qualified drivers.
+**Hands-on CTO and founding engineer of [AvatarFleet](https://avatarfleet.com)'s DriverHub.**
+I built it from the first line of code: the applicant tracking, compliance and learning
+platform trucking fleets use to hire and keep qualified drivers. 30+ years of engineering
+behind it, from data centers and security programs to production SaaS.
 
 ### What drives me
 
@@ -15,7 +16,7 @@ qualified drivers.
 
 ### What I'm building now
 
-These days I spend most of my time on two things:
+Where my time goes these days:
 
 - **Turning one big platform into a fleet of small, focused apps.** I built *keel*, a shared
   Python framework (auth, roles, settings, audit, UI shell, deploy tooling), and a dozen-plus
@@ -29,6 +30,13 @@ These days I spend most of my time on two things:
   working: I traded my 16" MacBook Pro for a MacBook Air. The heavy lifting
   happens in the lab; the laptop is just where I supervise an army of agents working on my
   behalf.
+- **Connecting fleets to everything they use.** Dozens of production integrations across
+  payroll and HRIS (ADP, Paylocity, Paycom), ATS (iCIMS, Indeed), screening and MVRs
+  (HireRight, Asurint, Accurate, DriverIQ, SambaSafety), telematics (Samsara, TBS), training
+  (LearnUpon) and messaging (Twilio, SparkPost). REST, SOAP, XML, JSON, GraphQL: whatever
+  the other side speaks.
+- **Keeping it secure.** I took the company through SOC 2 and have run the program for
+  three years.
 
 ### What I reach for
 
@@ -37,15 +45,21 @@ These days I spend most of my time on two things:
 - **PostgreSQL** (20+ years and counting), plus **DuckDB** for analytics
 - **htmx** + **CoreUI** for server-rendered UIs that stay simple
 - **MCP** (FastMCP) to give AI assistants safe, scoped access to real data
+- **vLLM** with local models alongside frontier LLMs
 - **Docker Compose** everywhere: one image per app, pull-based deploys, same stack on a
   laptop, a dev box or AWS
 - **AWS** (EC2, RDS, ALB, S3), **GitHub Actions**, **Sentry**, **Twilio**
 
 ### The homelab
 
-My homelab is where the work actually gets built: a seven-server **Proxmox** cluster with a
-pair of **NVIDIA RTX Pro 6000 Blackwell** GPUs for local AI. It runs dozens of containers and
-VMs:
+My homelab is where the work actually gets built: a seven-node **Proxmox** cluster on a
+**25 Gb** network, running dozens of containers and VMs, plus dedicated local AI workstations:
+
+- 🧠 Dual **NVIDIA RTX Pro 6000 Blackwell** serving **Qwen** through **vLLM**
+- 🎙️ An **RTX 5090** for voice models
+- 🍎 A **Mac mini M4** hosting the obligatory personal AI assistant du jour (currently Hermes)
+
+The cluster runs:
 
 - 🧪 **Staging environments** that mirror the production stack
 - ✅ **Local CI runners**, so checks run fast and close to the code
